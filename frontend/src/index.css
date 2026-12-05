@@ -1,1 +1,30 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap");
+
 @import "tailwindcss";
+@import "./App.css";
+
+@theme {
+    /* Colors */
+    --color-primary: #FFCE1A;
+    --color-secondary: #0D0842;
+    --color-background: #F3F3F3;
+    --color-favorite: #FF5841;
+    --color-search: #EAEAEA;
+
+    /* Fonts */
+    --font-primary: "Montserrat", sans-serif;
+    --font-secondary: "Nunito Sans", sans-serif;
+
+    /* Containers */
+    --container-layout: 96rem;
+}
+
+@layer base {
+    html {
+        scroll-behavior: smooth;
+    }
+
+    body {
+        @apply font-primary text-secondary;
+    }
+}
