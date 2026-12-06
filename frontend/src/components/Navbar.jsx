@@ -9,8 +9,8 @@ import { IoSearchOutline } from "react-icons/io5";
 import { HiOutlineUser } from "react-icons/hi";
 
 import { useState } from "react";
-// import { useSelector } from "react-redux";
-// import { useAuth } from "../context/AuthContext";
+import { useSelector } from "react-redux";
+import { useAuth } from "../context/AuthContext";
 
 import avatarImg from "../assets/avatar.png";
 
@@ -24,21 +24,16 @@ const navigation = [
 const Navbar = () => {
     const [isDropdownOpen, setIsDropdownOpen] = useState(false);
 
-    // const cartItems = useSelector(
-    //     (state) => state.cart.cartItems
-    // );
-    //
-    // const { currentUser, logout } = useAuth();
+    const cartItems = useSelector(
+        (state) => state.cart.cartItems
+    );
 
-    ///////////////////////////////////
-    const currentUser = true;
-    const cartItems = [];
-    ///////////////////////////////////
+    const { currentUser, logout } = useAuth();
 
     const token = localStorage.getItem("token");
 
     const handleLogOut = () => {
-        // logout();
+        logout();
         setIsDropdownOpen(false);
     };
 
