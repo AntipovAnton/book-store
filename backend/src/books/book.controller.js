@@ -40,7 +40,7 @@ const getSingleBook = async (req, res) => {
 }
 
 // update book data
-const UpdateBook = async (req, res) => {
+const updateBook = async (req, res) => {
     try {
         const {id} = req.params;
         const updatedBook =  await Book.findByIdAndUpdate(id, req.body, {new: true});
@@ -78,6 +78,6 @@ module.exports = {
     postABook,
     getAllBooks,
     getSingleBook,
-    UpdateBook,
+    updateBook,
     deleteABook
 }

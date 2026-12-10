@@ -41,7 +41,7 @@ const CheckoutPage = () => {
 
         try {
             await createOrder(newOrder).unwrap();
-            await Swal.fire({
+            Swal.fire({
                 title: "Confirmed Order",
                 text: "Your order placed successfully!",
                 icon: "warning",
